@@ -4,5 +4,5 @@ a CO2/air quality monitor which logs data to a dashboard and alerts when the roo
 
 Author: Tony Nguyen
 
-## Table of Contents:
-[Requirements] (/docs/requirements.md)
+## Table of Contents
+[Requirements](/docs/requirements.md)
